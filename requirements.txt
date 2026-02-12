@@ -1,0 +1,8 @@
+torch
+transformers
+sentence-transformers
+faiss-cpu
+PyPDF2
+numpy
+scikit-learn
+tqdm
